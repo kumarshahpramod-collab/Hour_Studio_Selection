@@ -1,0 +1,6 @@
+{
+  "name": "Hour Studio by Ethos",
+  "description": "Guided luxury watch finder, side-by-side comparison, and assisted-sale concierge for curated timepieces under ₹1,00,000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

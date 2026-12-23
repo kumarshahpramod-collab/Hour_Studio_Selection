@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistance Confirmation — Hour Studio by Ethos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="218b751ff0764ab4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D6F2E1',
+        'on-success-container': '#0E4025',
+        'warning': '#8F5F00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0C7',
+        'on-warning-container': '#573900',
+        'light-primary': '#041534',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B2A4A',
+        'light-on-primary-container': '#D9E2FF',
+        'light-secondary': '#755A31',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDB',
+        'light-on-secondary-container': '#5B421C',
+        'light-tertiary': '#211300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3C2600',
+        'light-on-tertiary-container': '#E5C18F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#C5C6CF',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#B7C6EE',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C6EE',
+        'dark-on-primary': '#213050',
+        'dark-primary-container': '#1B2A4A',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#E5C18F',
+        'dark-on-secondary': '#422C07',
+        'dark-secondary-container': '#5E441E',
+        'dark-on-secondary-container': '#FFEEDB',
+        'dark-tertiary': '#E7C08B',
+        'dark-on-tertiary': '#432C03',
+        'dark-tertiary-container': '#3C2600',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#45464E',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464E',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#4F5E81',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface">
+    <!-- Header -->
+    <header class="px-page-margin py-gutter-md flex items-center justify-center border-b border-light-surface-container bg-light-surface-container-lowest">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">watch</span>
+        <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Hour Studio by Ethos</span>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Confirmation Hero -->
+      <section class="flex flex-col items-start gap-gutter-md">
+        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">check_circle</span>
+        </span>
+        <div class="flex flex-col gap-1">
+          <span class="inline-flex items-center self-start px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-component-id="badge-success" data-component-type="badge" data-component-variant="success">
+            <span data-design-text-token="label-sm">Submitted</span>
+          </span>
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+            Your request has been submitted.
+          </h1>
+          <p class="text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            An Ethos watch specialist will reach out via your preferred contact method shortly.
+          </p>
+        </div>
+      </section>
+
+      <!-- Reference & Details Card -->
+      <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-4">
+        <div class="flex items-center justify-between pb-3 border-b border-light-surface-container">
+          <span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Reference Number</span>
+          <span id="req-ref" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">HS-ETH-482910</span>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Selected Watches</span>
+          <div id="conf-watches" class="flex flex-col gap-1.5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5 pt-2 border-t border-light-surface-container">
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Your Preferences</span>
+          <div id="conf-prefs" class="flex flex-wrap gap-1.5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 pt-2 border-t border-light-surface-container">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Contact Method</span>
+            <span id="conf-contact" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">WhatsApp</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Assistance Option</span>
+            <span id="conf-store" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Online Ethos Specialist</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actions -->
+      <section class="mt-auto flex flex-col gap-gutter-md">
+        <a href="../recommended-watches/RecommendedWatches.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center w-full min-h-[48px] px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Return to Recommendations</span>
+        </a>
+        <a href="../watch-finder-entry/WatchFinderEntry.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center w-full min-h-[48px] px-5 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-lg">Continue Shopping</span>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const WATCH_MAP = {
+      'seiko-presage-srpb43': { brand: 'Seiko', model: 'Presage Cocktail Time', price: 42000 },
+      'tissot-prx-p80': { brand: 'Tissot', model: 'PRX Powermatic 80', price: 64500 },
+      'citizen-ecodrive-bm8180': { brand: 'Citizen', model: 'Eco-Drive Field Garrison', price: 22900 }
+    };
+
+    const BUDGET_LABELS = {
+      'under-10k': 'Under ₹10,000',
+      '10k-25k': '₹10,000 – ₹25,000',
+      '25k-50k': '₹25,000 – ₹50,000',
+      '50k-75k': '₹50,000 – ₹75,000',
+      '75k-100k': '₹75,000 – ₹1,00,000'
+    };
+
+    try {
+      const reqStr = localStorage.getItem('hs_last_request');
+      if (reqStr) {
+        const req = JSON.parse(reqStr);
+        if (req.id) document.getElementById('req-ref').textContent = req.id;
+        if (req.contact) document.getElementById('conf-contact').textContent = req.contact;
+        if (req.store) document.getElementById('conf-store').textContent = req.store;
+      }
+
+      let watchIds = ['tissot-prx-p80'];
+      const c = localStorage.getItem('hs_compare');
+      const sel = localStorage.getItem('hs_selected_watch');
+      if (c && JSON.parse(c).length > 0) watchIds = JSON.parse(c);
+      else if (sel) watchIds = [sel];
+
+      document.getElementById('conf-watches').innerHTML = watchIds.map(id => {
+        const w = WATCH_MAP[id] || WATCH_MAP['tissot-prx-p80'];
+        return `
+          <div class="flex items-center justify-between text-body-md">
+            <span class="font-medium text-light-on-surface">${w.brand} ${w.model}</span>
+            <span class="text-light-primary tabular-nums">₹${w.price.toLocaleString('en-IN')}</span>
+          </div>
+        `;
+      }).join('');
+
+      const budget = localStorage.getItem('hs_budget') || '25k-50k';
+      const styles = JSON.parse(localStorage.getItem('hs_styles') || '["Classic","Contemporary"]');
+      const occasions = JSON.parse(localStorage.getItem('hs_occasions') || '["Office and business"]');
+      const tags = [BUDGET_LABELS[budget] || budget, ...styles, ...occasions];
+      document.getElementById('conf-prefs').innerHTML = tags.map(t => `<span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">${t}</span>`).join('');
+    } catch (e) {}
+  </script>
+
+
+</body></html>

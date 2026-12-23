@@ -1,0 +1,481 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommended Watches — Hour Studio by Ethos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="218b751ff0764ab4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D6F2E1',
+        'on-success-container': '#0E4025',
+        'warning': '#8F5F00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0C7',
+        'on-warning-container': '#573900',
+        'light-primary': '#041534',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B2A4A',
+        'light-on-primary-container': '#D9E2FF',
+        'light-secondary': '#755A31',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDB',
+        'light-on-secondary-container': '#5B421C',
+        'light-tertiary': '#211300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3C2600',
+        'light-on-tertiary-container': '#E5C18F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#C5C6CF',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#B7C6EE',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C6EE',
+        'dark-on-primary': '#213050',
+        'dark-primary-container': '#1B2A4A',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#E5C18F',
+        'dark-on-secondary': '#422C07',
+        'dark-secondary-container': '#5E441E',
+        'dark-on-secondary-container': '#FFEEDB',
+        'dark-tertiary': '#E7C08B',
+        'dark-on-tertiary': '#432C03',
+        'dark-tertiary-container': '#3C2600',
+        'dark-on-tertiary-container': '#FFEEDB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#45464E',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464E',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#4F5E81',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface pb-24">
+    <!-- Header -->
+    <header class="px-page-margin py-gutter-md flex items-center justify-between border-b border-light-surface-container bg-light-surface-container-lowest sticky top-0 z-20">
+      <a href="../watch-finder-entry/WatchFinderEntry.html" class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">watch</span>
+        <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Hour Studio</span>
+      </a>
+      <a href="../assisted-sale-request/AssistedSaleRequest.html" class="inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">support_agent</span>
+        <span data-design-text-token="label-md">Ask Specialist</span>
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Title & Explanation -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">
+          Recommended Watches
+        </h1>
+        <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Selected based on your budget, preferred style and occasion.
+        </p>
+      </section>
+
+      <!-- Selected Preferences Summary + Edit -->
+      <section class="rounded-md bg-light-surface-container-low p-3 flex flex-col gap-2.5 border border-light-surface-container">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Your Preferences</span>
+          <a href="../budget-selection/BudgetSelection.html" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1 min-h-[32px] px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-md">Edit Preferences</span>
+          </a>
+        </div>
+        <div id="pref-chips" class="flex flex-wrap gap-1.5">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Recommendations Container (Normal, Empty, or Error state) -->
+      <section id="results-container" class="flex flex-col gap-gutter-lg">
+        <!-- Rendered by JS -->
+      </section>
+
+      <!-- Development-only Demo Panel -->
+      <section class="rounded-md border border-dashed border-light-outline bg-light-surface-container-low p-3.5 flex flex-col gap-2.5">
+        <div class="flex items-center justify-between">
+          <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">DEMO CONTROLS (PRESENTER ONLY)</span>
+          <button id="toggle-demo-btn" type="button" class="font-label text-label-sm text-light-secondary underline">Hide</button>
+        </div>
+        <div id="demo-controls-body" class="grid grid-cols-2 gap-2">
+          <button type="button" data-demo="normal" class="demo-btn px-2.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-left font-label text-label-sm text-light-on-surface">1. Normal Flow</button>
+          <button type="button" data-demo="no-match" class="demo-btn px-2.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-left font-label text-label-sm text-light-on-surface">2. No Matching Products</button>
+          <button type="button" data-demo="service-fail" class="demo-btn px-2.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-left font-label text-label-sm text-light-on-surface">3. Service Failure</button>
+          <button type="button" data-demo="unavailable" class="demo-btn px-2.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-left font-label text-label-sm text-light-on-surface">4. Product Unavailable</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Compare Dock -->
+    <div id="compare-dock" hidden class="fixed bottom-0 left-0 right-0 max-w-md mx-auto px-page-margin py-gutter-md bg-light-primary text-light-on-primary flex items-center justify-between gap-3 z-30">
+      <div class="flex items-center gap-2">
+        <span id="compare-count" class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums">0</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Selected to compare (max 3)</span>
+      </div>
+      <a id="compare-go-btn" href="../product-comparison/ProductComparison.html" class="inline-flex items-center gap-1.5 min-h-[40px] px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-md">
+        <span data-design-text-token="label-md">Compare</span>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="6125d96dcb66510b===../../images/watch_seiko_presage.jpg|||74e118efb0922ef3===../../images/watch_tissot_prx.jpg|||2e0b08a9359487d4===../../images/watch_citizen_ecodrive.jpg|||73f11751fe6478c0===../../images/watch_casio_edifice.jpg|||68b4f6c278dbbf91===../../images/watch_titan_edge.jpg|||a065214c87e6fc91===../../images/watch_fossil_heritage.jpg|||2b33e56f1788dcf5===../../images/style_classic.jpg|||e9d69174c32dfd7f===../../images/style_minimal.jpg|||0c9d709b6b62b33a===../../images/style_sport.jpg|||3a673c7edb96ba59===../../images/style_fashion.jpg|||7b14fcf47cfeee98===../../images/style_contemporary.jpg|||06b4c81b5e980c65===../../images/hero_watch.jpg">
+    const CATALOGUE = [
+      { id: 'seiko-presage-srpb43', brand: 'Seiko', model: 'Presage Cocktail Time', price: 42000, style: 'Classic', occasion: ['Office and business', 'Special occasions', 'Gifting'], movement: 'Automatic', caseMaterial: 'Stainless Steel', dialColour: 'Ice Blue Sunburst', strapType: 'Calfskin Leather', waterResistance: '50m', warranty: '2-Year Official Seiko India Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBP2lm-GriEdowyN81vY_E5ek6U3mxYBybPpxdbXqpiKyUv2MK5r6e8oHI0IswIG02aLzRsiHm1vMvepx8Ql2lguCn7_Bwc2N_vGhnXUQhvSsPACKvfwfniNVtDk5wqIc9FmBIDOOzzczOPcQI7WKlp0I8ishApXbY_g_qxBGLWvI-aE5uVSCqLluCh7j8gKVnl5vw-bZfwkh8oraC3vOiPKLoRHNXxdnhT9edM5rCfEax1gemNzrS-zyxQjtw' },
+      { id: 'tissot-prx-p80', brand: 'Tissot', model: 'PRX Powermatic 80', price: 64500, style: 'Contemporary', occasion: ['Office and business', 'Everyday wear', 'Special occasions'], movement: 'Swiss Automatic', caseMaterial: '316L Stainless Steel', dialColour: 'Deep Navy Tapisserie', strapType: 'Integrated Steel Bracelet', waterResistance: '100m', warranty: '2-Year International Tissot Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrApJU0WPz9jsF4BYXeWLgJawRHryfTRT2_DgcsMQPr0irwgFvmZXw1ej6yfs8_nFzRZ4v1ZD90SvRgGBdIUV5dhyxfnNtTQX0yXo1xIIXfYFtY46BWDaAIN6FV0a6H-okysdb77PqDhem-e69L2Az6vkwWQAalygU8iC_s_6YprU7vTvcCYZogOvm7g9_Hy--sjIcwCHsNY0CK-ccsMuNoWU6q51nP9jnZzzHWq8nJGDbu0qytR3L1p_-E' },
+      { id: 'citizen-ecodrive-bm8180', brand: 'Citizen', model: 'Eco-Drive Field Garrison', price: 22900, style: 'Sport', occasion: ['Everyday wear', 'Sports and outdoor'], movement: 'Eco-Drive Solar', caseMaterial: 'Super Titanium', dialColour: 'Matte Charcoal', strapType: 'Saddle Leather', waterResistance: '100m', warranty: '3-Year Citizen India Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAb1zIa63IdibVCdAVn2IPVQcvtTecw-LLUUljipWoek_imEg6xDDZWHFwIURljY-7WSysVLGu1B5f_d_tG1CSooBGqQC0fOIjTCfdR53MAwZMBVSQenjLdyCEH8g1x9EC1cPj_iSuVdmJAcuHej12HmxP4-3hHvPxci_2xcP5cuaNXmFMUFqdSLbsN3I9WRGmpnADFC_zbJClP52rMVDfedrwm0pDRs7mZGLrto65LeH4clZvkrJ7FFGdC7sUtl8w' },
+      { id: 'casio-edifice-efr', brand: 'Casio', model: 'Edifice Sapphire Chrono', price: 14995, style: 'Sport', occasion: ['Everyday wear', 'Sports and outdoor', 'Office and business'], movement: 'Quartz Chronograph', caseMaterial: 'Stainless Steel', dialColour: 'Obsidian Black', strapType: 'Steel Bracelet', waterResistance: '100m', warranty: '2-Year Casio India Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBG_4wPhyA0F2P7Y8t6rihOlzucBVWscmBmfg8WmE7EFXgWBn96uZSF19j9d7wUzRg3_OKnz_cjBZycG7NMA5MWFwnCZ6umzpDe8IWNlBDD69pxFRASI-OOxqOXtF0BYmKaaA4Whr_-FoVpuEvUYnL2S0lG2riQ7NU2Kym8LsnvElkEB9k6WEC8sWlmWiVM689UaoiAQjfnz3DEuTLI8EYrbusM6qa2LD9kF4ZM4-lt7-C8dVzpyK5QZMX6mQ' },
+      { id: 'titan-edge-ceramic', brand: 'Titan', model: 'Edge Ceramic Ultra-Slim', price: 28995, style: 'Minimal', occasion: ['Office and business', 'Special occasions', 'Gifting'], movement: 'Ultra-Slim Quartz', caseMaterial: 'Black Ceramic', dialColour: 'Matte Black', strapType: 'Ceramic Bracelet', waterResistance: '30m', warranty: '2-Year Titan Official Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrA5fHjHv6v52O5Gkx9vuMfbi4WQdkraHONkat6NShrOF4gJJA9XKZipbMBfIZ8aLBVQi9ej6N0QdOSHNO4v2fVq9spc7dcAHIHLFd5KovwhAdqivK2lLoTt9lNquDd2YJszZslh3FHJUcE_EBFAmhOi_qsNmIhEROi3nVbsNC8zF6zfWQstXi9YR8K8njrqEmSlyoX7sg9-eRPCoOoU8Cg2MHnDamNUEfYVYF-MyhBtQNOkWdJsBi9xcQ' },
+      { id: 'fossil-heritage-auto', brand: 'Fossil', model: 'Heritage Automatic', price: 19995, style: 'Classic', occasion: ['Everyday wear', 'Gifting'], movement: 'Automatic', caseMaterial: 'Brushed Steel', dialColour: 'Warm Ivory', strapType: 'Cognac Leather', waterResistance: '50m', warranty: '2-Year Fossil India Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBYYWOsOlchl7bN5-pZ1kQHZCyzeNBefElloyznDlR5nLMF1M-MR4huUTrgqEmLz3Bt4tg_JtBJV59XGv8qcZf3YZGv6pbYgY47hl8N--UYEpOixP84rfe5kN8SEILNQEfcTCm844rZGnWjFMeau6CMCsUdN7StULRmfHDXMFF5dJ_15MXkEGNKOyv82sE3ibCMO8uLRkVVaFp6MrePc3YEcNmjFOkGTTyz7yS_tKMJf3rfKtz4wD77zuPJCG5NrQ' },
+      { id: 'tissot-gentleman-q', brand: 'Tissot', model: 'Gentleman Quartz', price: 37500, style: 'Classic', occasion: ['Office and business', 'Special occasions', 'Gifting'], movement: 'Swiss Quartz', caseMaterial: '316L Stainless Steel', dialColour: 'Silver Sunburst', strapType: 'Brown Alligator-Grain Leather', waterResistance: '100m', warranty: '2-Year International Tissot Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAn5LppmhwTljpn0tJpFY1hEI_uXcofTUdTZhWNwsvnLuK3Q9YlzQgqCmTSjhZfdQVwLqkZYQ44wBDYkvLL2Uv37Xwi4Kf2bPmmTjXW2QyY1DzQP5Q_nDps9WrgfUnoj3eMh30j9Uf05n6JzKEiisUqNHbgBkBmaGPHYgOnIsMp0lubu5tVtyVn2O2Jd0laVzZSa79K2xnZ_-pKrBXoYQ4MboWQjjKtkHqfF8aK0BNExhwzqy9atQ' },
+      { id: 'timex-marlin-bauhaus', brand: 'Timex', model: 'Marlin Milanese', price: 9495, style: 'Minimal', occasion: ['Everyday wear', 'Office and business', 'Gifting'], movement: 'Quartz', caseMaterial: 'Polished Steel', dialColour: 'Crisp White', strapType: 'Steel Mesh', waterResistance: '30m', warranty: '1-Year Timex India Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC1KHSkmQmw8dwHPBw-A6ekYP3RV6OtAev7clagfUw0UH2rehHTPeF2MLlXyfawqiOX7SEslpfFtECKLXY28tm0BFZyYcBgW0QiweFdsPKahLCErNfbT_xPVtqMfhjnvhbPYjUbbXvK0rADaNGlftBdelw1JcMy3SuyeIfz2j9GU5fuUdvJqLAgzWNH6uoFEkLfZYCHhl1PfAECnV-u26O-82Gfyk2igccWl5VNt3lVrKQnXhI9' },
+      { id: 'seiko-prospex-diver', brand: 'Seiko', model: 'Prospex Solar Diver', price: 54000, style: 'Sport', occasion: ['Sports and outdoor', 'Everyday wear'], movement: 'Solar Quartz', caseMaterial: 'Stainless Steel', dialColour: 'Deep Black', strapType: 'Brushed Steel Bracelet', waterResistance: '200m', warranty: '2-Year Official Seiko India Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD0JVTirp-slbDtvuGtS5915cbvtnTLBJQvw4QrpA-C3WviYNqRNSyn7Ep-K5VmRv76AYIv3rPULT2-f4OGLYrUQgMtN_1pG2gD-AKY73kwpePjgWmIS8HzrIA2OYJbxKS7iCEB2L9czLBCwrAKZgJbOSZRl7uNC7ykYal6MGko_ZxH3Q6_XL-13jyvWfUeQe0uNtb7hCGfLDrGOZDw0xCCofznETpKbW91HeBKwii4Y1jMZFQ' },
+      { id: 'michael-kors-lexington', brand: 'Michael Kors', model: 'Lexington Rose Gold', price: 21500, style: 'Fashion', occasion: ['Special occasions', 'Gifting', 'Office and business'], movement: 'Quartz', caseMaterial: 'Rose Gold-Tone Steel', dialColour: 'Champagne', strapType: 'Rose Gold-Tone Bracelet', waterResistance: '50m', warranty: '2-Year Official Brand Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDp3-d_4QH-AuErATuOJJ38B4WBcw3V05LFckO3WBh9uEv6JRWJ-APRhfzDEz1yJX5ULwUFUXmIdsBupupDhtPToXaGm-ypj28keUtbgI43rdGRU7k9aNi3MtiojtYXwl7syyA6rLLL-Jv74ZX2-B2T_A7hK-foHE2nxE_ra7SYuBL-5vS9XU6sdVvRrNtzCu7HXkKm6t3be3Q9i--criu_THrZobO5wKnJCl5N7nOnAQh_0NU_' },
+      { id: 'tissot-prx-green', brand: 'Tissot', model: 'PRX Green Automatic', price: 82500, style: 'Contemporary', occasion: ['Special occasions', 'Office and business', 'Everyday wear'], movement: 'Swiss Automatic', caseMaterial: '316L Stainless Steel', dialColour: 'Emerald Sunray', strapType: 'Integrated Steel Bracelet', waterResistance: '100m', warranty: '2-Year International Tissot Warranty', availability: 'Available at Ethos', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAEHQa4lbDOYvpc8pgw3ib1RxUzznpLXyTXCznRRDOmJZcH8eVm9uKKtpqzR-9JRWArlVclo-3VWvW-jP_rNIlrzURAlWHReHArIhxlM_rc4rBGQbsJ7HCtAloHZBqNjCF8sdi0yvPfin2PmFUhDpNTKK8laGkqTY9ezQbNHpKnSmbS15F5-uAgR8mQknlxfR-1Ar-HDNX8UlnPyDS2SrInGr8u0njoca_HdidqmT7ir2jJc0jB2CVXiq9VhA' },
+      { id: 'citizen-tsuyosa-blue', brand: 'Citizen', model: 'Tsuyosa Automatic', price: 36900, style: 'Contemporary', occasion: ['Everyday wear', 'Office and business', 'Gifting'], movement: 'Automatic', caseMaterial: 'Stainless Steel', dialColour: 'Navy Blue', strapType: 'Integrated Steel Bracelet', waterResistance: '50m', warranty: '3-Year Citizen India Warranty', availability: 'Currently unavailable', image: 'https://lh3.googleusercontent.com/aida/ALJJyrByxKzoJeLq_YOaOsV02YMFtrlQWFjmbQRhHL4bPDscim47q6T766RpneI41xPC1cHeVAbiSZjqfsVpyJdY5sAt-PpEgRhL759aNPSbzXKEd12PkGP7X69BXSrKxiFQ2BfGuN0VOftGXbXTdpqIO93N3SznX_ksUFa4DpoF3gV43VZQc-IyCLUelzbtDG5Jhnsi8JvjSL97CTMGhoRo0dDzMa8gUq7-SD8hyz-M3j__oXvD' }
+    ];
+
+    const BUDGET_RANGES = {
+      'under-10k': [0, 10000, 'Under ₹10,000'],
+      '10k-25k': [10000, 25000, '₹10,000 – ₹25,000'],
+      '25k-50k': [25000, 50000, '₹25,000 – ₹50,000'],
+      '50k-75k': [50000, 75000, '₹50,000 – ₹75,000'],
+      '75k-100k': [75000, 100000, '₹75,000 – ₹1,00,000']
+    };
+
+    let budget = '25k-50k';
+    let styles = ['Classic', 'Contemporary'];
+    let occasions = ['Office and business', 'Everyday wear'];
+    let compareIds = [];
+    let demoMode = 'normal';
+
+    try {
+      budget = localStorage.getItem('hs_budget') || budget;
+      const s = localStorage.getItem('hs_styles');
+      if (s) styles = JSON.parse(s);
+      const o = localStorage.getItem('hs_occasions');
+      if (o) occasions = JSON.parse(o);
+      const c = localStorage.getItem('hs_compare');
+      if (c) compareIds = JSON.parse(c);
+    } catch (e) {}
+
+    function formatINR(num) {
+      return '₹' + num.toLocaleString('en-IN');
+    }
+
+    function scoreWatches() {
+      const [minP, maxP] = BUDGET_RANGES[budget] || [0, 100000];
+      return CATALOGUE
+        .filter(w => demoMode === 'unavailable' ? true : w.availability === 'Available at Ethos')
+        .map(w => {
+          let score = 0;
+          const budgetMatch = w.price >= minP && w.price <= maxP;
+          const styleMatch = styles.includes(w.style);
+          const occasionMatch = w.occasion.some(oc => occasions.includes(oc));
+          if (budgetMatch) score += 40;
+          if (styleMatch) score += 35;
+          if (occasionMatch) score += 25;
+          const isExact = budgetMatch && styleMatch && occasionMatch;
+          return { ...w, score, isExact, budgetMatch, styleMatch, occasionMatch };
+        })
+        .sort((a, b) => b.score - a.score || a.price - b.price);
+    }
+
+    function renderPrefs() {
+      const chipsEl = document.getElementById('pref-chips');
+      const budgetLabel = (BUDGET_RANGES[budget] || [])[2] || 'All Budgets';
+      const allTags = [budgetLabel, ...styles, ...occasions];
+      chipsEl.innerHTML = allTags.map(tag => `
+        <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">${tag}</span>
+      `).join('');
+    }
+
+    function renderDock() {
+      const dock = document.getElementById('compare-dock');
+      const countEl = document.getElementById('compare-count');
+      if (compareIds.length > 0) {
+        dock.hidden = false;
+        countEl.textContent = compareIds.length;
+      } else {
+        dock.hidden = true;
+      }
+    }
+
+    function renderResults() {
+      const container = document.getElementById('results-container');
+
+      if (demoMode === 'service-fail') {
+        container.innerHTML = `
+          <div class="rounded-md border border-light-error bg-light-error-container p-5 flex flex-col gap-3">
+            <div class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-[22px] text-light-on-error-container shrink-0" aria-hidden="true">error_outline</span>
+              <div class="flex flex-col gap-1">
+                <h2 class="font-title text-title-md text-light-on-error-container" data-design-text-token="title-md">We could not load recommendations right now.</h2>
+                <p class="text-body-md text-light-on-error-container" data-design-text-token="body-md">Your budget, style, and occasion selections are saved. Please retry or browse our catalogue directly.</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="button" id="retry-btn" class="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+                <span data-design-text-token="label-md">Retry Recommendations</span>
+              </button>
+              <a href="../assisted-sale-request/AssistedSaleRequest.html" class="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded border border-light-on-error-container text-light-on-error-container font-label text-label-md">
+                <span data-design-text-token="label-md">Get Assisted-Sale Support</span>
+              </a>
+            </div>
+          </div>
+        `;
+        document.getElementById('retry-btn').addEventListener('click', () => {
+          demoMode = 'normal';
+          renderResults();
+        });
+        return;
+      }
+
+      if (demoMode === 'no-match') {
+        const alternatives = CATALOGUE.filter(w => w.availability === 'Available at Ethos').slice(0, 2);
+        container.innerHTML = `
+          <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-5 flex flex-col gap-3">
+            <span class="material-symbols-outlined text-[28px] text-light-secondary" aria-hidden="true">search_off</span>
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">We could not find an exact match.</h2>
+            <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Try broadening your budget or style preferences, or speak with an Ethos watch specialist for bespoke options.</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="../budget-selection/BudgetSelection.html" class="inline-flex items-center min-h-[44px] px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+                <span data-design-text-token="label-md">Broaden Preferences</span>
+              </a>
+              <a href="../assisted-sale-request/AssistedSaleRequest.html" class="inline-flex items-center min-h-[44px] px-4 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md">
+                <span data-design-text-token="label-md">Request Buying Assistance</span>
+              </a>
+            </div>
+          </div>
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Closest Available Alternatives</h3>
+          ${alternatives.map(renderCard).join('')}
+        `;
+        bindCardEvents();
+        return;
+      }
+
+      let scored = scoreWatches();
+      if (demoMode === 'unavailable') {
+        const unavail = scored.find(w => w.availability !== 'Available at Ethos');
+        const avail = scored.filter(w => w.availability === 'Available at Ethos').slice(0, 3);
+        scored = unavail ? [unavail, ...avail] : avail;
+      } else {
+        scored = scored.slice(0, 5);
+      }
+
+      container.innerHTML = scored.map(renderCard).join('');
+      bindCardEvents();
+    }
+
+    function renderCard(w) {
+      const isChecked = compareIds.includes(w.id);
+      const isAvailable = w.availability === 'Available at Ethos';
+      return `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col"
+        >
+          <div class="relative aspect-[4/3] bg-light-surface-container-low">
+            <img src="${w.image}" alt="${w.brand} ${w.model}" class="w-full h-full object-cover ${!isAvailable ? 'opacity-60' : ''}">
+            <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+              ${w.isExact && isAvailable ? '<span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Exact Match</span>' : ''}
+              <span class="px-2.5 py-1 rounded-full font-label text-label-sm ${isAvailable ? 'bg-success-container text-on-success-container' : 'bg-light-error-container text-light-on-error-container'}">${w.availability}</span>
+            </div>
+          </div>
+
+          <div class="p-4 flex flex-col gap-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">${w.brand} · ${w.style}</span>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">${w.model}</h2>
+              </div>
+              <span class="font-title text-title-md text-light-primary tabular-nums shrink-0" data-design-text-token="title-md">${formatINR(w.price)}</span>
+            </div>
+
+            <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              ${w.movement} · ${w.caseMaterial} · ${w.waterResistance}
+            </p>
+            <p class="text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+              ${w.warranty}
+            </p>
+
+            <footer class="pt-3 mt-1 border-t border-light-surface-container flex items-center justify-between gap-2">
+              <a
+                href="../product-details/ProductDetails.html?id=${w.id}"
+                data-watch-id="${w.id}"
+                class="view-details-link flex-1 inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container"
+              >
+                <span data-design-text-token="label-md">View Details</span>
+              </a>
+              <label class="inline-flex items-center gap-2 min-h-[44px] px-3 py-2 rounded border border-light-outline-variant cursor-pointer hover:bg-light-surface-container-low">
+                <input type="checkbox" class="compare-checkbox rounded border-light-outline text-light-primary focus:ring-light-primary" data-id="${w.id}" ${isChecked ? 'checked' : ''} ${!isAvailable ? 'disabled' : ''}>
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Compare</span>
+              </label>
+            </footer>
+          </div>
+        </article>
+      `;
+    }
+
+    function bindCardEvents() {
+      document.querySelectorAll('.compare-checkbox').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const id = cb.getAttribute('data-id');
+          if (cb.checked) {
+            if (compareIds.length >= 3) {
+              cb.checked = false;
+              return;
+            }
+            if (!compareIds.includes(id)) compareIds.push(id);
+          } else {
+            compareIds = compareIds.filter(x => x !== id);
+          }
+          try {
+            localStorage.setItem('hs_compare', JSON.stringify(compareIds));
+          } catch (e) {}
+          renderDock();
+        });
+      });
+
+      document.querySelectorAll('.view-details-link').forEach(link => {
+        link.addEventListener('click', () => {
+          try {
+            localStorage.setItem('hs_selected_watch', link.getAttribute('data-watch-id'));
+          } catch (e) {}
+        });
+      });
+    }
+
+    document.querySelectorAll('.demo-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        demoMode = btn.getAttribute('data-demo');
+        renderResults();
+      });
+    });
+
+    document.getElementById('toggle-demo-btn').addEventListener('click', (e) => {
+      const body = document.getElementById('demo-controls-body');
+      body.hidden = !body.hidden;
+      e.target.textContent = body.hidden ? 'Show' : 'Hide';
+    });
+
+    renderPrefs();
+    renderResults();
+    renderDock();
+  </script>
+
+
+</body></html>
